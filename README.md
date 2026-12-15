@@ -8,14 +8,7 @@
 **유통 서비스팀 개발자** · 2023.04 ~ 현재
 
 ### Tech
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-JSP · PL/SQL · JPA · Spring Security
+Java · Spring Boot · Spring Security · JPA · JSP · PL/SQL · Oracle · MySQL · Docker · Linux
 
 ### Side Projects
 - [OrderHubSystemDemo](https://github.com/s13dm/OrderHubSystemDemo): 락, 멱등성, 보안을 테스트로 검증한 주문 관리 시스템
