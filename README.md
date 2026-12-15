@@ -6,7 +6,7 @@
 ### Experience
 **유통 서비스 기간계 시스템 개발·운영** · 2023.04 ~ 현재
 
-쿠폰 · 고객 · 제휴사 연계/정산 · 대외 사이트 운영 · 회계/외부 시스템 연동 · 개인정보 보안
+- 쿠폰 · 고객 · 제휴사 연계/정산 · 대외 사이트 운영 · 회계/외부 시스템 연동 · 개인정보 보안
 ### Tech
 Java · Spring Boot · Spring Security · JPA · JSP · PL/SQL · Oracle · MySQL · Docker · Linux
 
