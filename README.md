@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there 👋
 
-<!--
-**s13dm/s13dm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java/Spring 백엔드 개발자 신동민입니다.
+유통 서비스 영업시스템을 개발·운영하고 있습니다.
 
-Here are some ideas to get you started:
+📫 이메일주소
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Career
+- 2023.04 ~ 현재　유통 서비스 영업시스템 개발·운영
+- 2026.09　정보처리기사 취득
+
+### Tech
+Java · Spring Boot · JSP · Oracle · MySQL · Docker
