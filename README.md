@@ -11,7 +11,7 @@
 Java · Spring Boot · Spring Security · JPA · JSP · PL/SQL · Oracle · MySQL · Docker · Linux
 
 ### Side Projects
-- [OrderHubSystemDemo](https://github.com/s13dm/OrderHubSystemDemo): 락, 멱등성, 보안을 테스트로 검증한 주문 관리 시스템
+- [OrderHubSystemDemo](https://github.com/s13dm/OrderHubSystemDemo):  락, 멱등성, 보안을 테스트로 검증한 주문 관리 시스템
 
 ### Education & Certificates
 - 명지대학교 응용소프트웨어학과 졸업
